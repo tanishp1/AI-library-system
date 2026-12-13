@@ -1,0 +1,38 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Smart Library - discover, borrow, and enjoy your next great read.">
+    <title>{% block title %}Smart Library{% endblock %}</title>
+    <link rel="stylesheet" href="{% static 'css/site.css' %}">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-content">
+            <a class="brand" href="{% url 'home' %}" aria-label="Smart Library home">
+                <span class="brand-mark" aria-hidden="true">S</span>
+                <span>Smart Library</span>
+            </a>
+            <nav class="main-nav" aria-label="Main navigation">
+                <a href="#collection">Collection</a>
+                <a href="#services">Services</a>
+                <a href="#membership">Membership</a>
+            </nav>
+            <a class="header-link" href="/admin/">Staff sign in</a>
+        </div>
+    </header>
+
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <span>Smart Library</span>
+            <span>Read more. Discover more.</span>
+        </div>
+    </footer>
+</body>
+</html>
